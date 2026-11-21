@@ -18,20 +18,20 @@ Description: folder synchronization with OneDrive
  storage.
 
 Package: openmediavault
-Version: 8.7.0-1
+Version: 8.7.1-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 19497
+Installed-Size: 19498
 Depends: php-fpm, libpam-modules, php-json, dpkg, patch, dash, mawk | gawk, php-cgi, php-cli, php-mbstring, php-pam, sudo, ethtool, python3-dialog, python3-samba, acl, iproute2, xfsprogs, jfsutils, ntfs-3g, wsdd-server, sdparm, mdadm, postfix, libsasl2-modules, bsd-mailx, python3-dbus, linux-cpupower, rsyslog, logrotate, smartmontools, openssl, openssh-server, uuid, tzdata, nfs-kernel-server, lsb-release, sshpass, grep, zstd, wget, util-linux, samba, samba-common-bin, rsync, apt-utils, netplan.io, avahi-daemon, libnss-mdns, iptables, monit, beep, php-bcmath, sed, gdisk, rrdtool, collectd, cron, anacron, quota, php-xml, login, quotatool, whiptail, lvm2, ca-certificates, libc-bin, findutils, coreutils, xmlstarlet, mount, parted, bash, diffutils, lsof, gnupg, rrdcached, locales, nginx, bash-completion, python3, f2fs-tools, python3-apt, wpasupplicant, systemd, systemd-sysv, btrfs-progs, jc, samba-vfs-modules, pciutils, python3-pyudev, python3-natsort, jq, chrony, python3-netifaces, udev, python3-lxml, openmediavault-salt (>= 8.1.0), libnss-myhostname, php-yaml, python3-click, python3-cached-property, python3-polib, libnss-systemd, libnss-resolve, debian-archive-keyring, openmediavault-keyring, systemd-resolved, python3-packaging, unattended-upgrades, apt-listchanges, apticron, debconf (>= 0.5) | debconf-2.0
 Conflicts: cloud-init, gdm3, lightdm, lxdm, sddm, slim, wdm, xdm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault/openmediavault_8.7.0-1_all.deb
-Size: 8492932
-SHA256: 9132c582f639a2d3764a1379996ea60c64768361b2f4f4e99742fccdc593c127
-SHA1: ca076141a301ea7b7be6a8fd43f88dd7c6ac7085
-MD5sum: e4ec4643296643c3607d70f739abb112
+Filename: pool/main/o/openmediavault/openmediavault_8.7.1-1_all.deb
+Size: 8492992
+SHA256: 50b4c8dd88eedf1cd9048251d0ef9cf9868733a6e6104480d8b0e50de318d57d
+SHA1: 7dd86e838c6c2a62567c223cb360935ae437624f
+MD5sum: 562bba233e8f126a9512be378439b4fa
 Description: openmediavault - The open network attached storage solution
  openmediavault is a small and simple to use network attached storage system
  with a smart WebGUI.
@@ -174,19 +174,19 @@ Description: openmediavault environment variables plugin
 Plugin-Section: monitoring
 
 Package: openmediavault-filebrowser
-Version: 8.0.7-4
+Version: 8.0.8-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 161
-Depends: openmediavault (>= 8.6.1), podman, catatonit, nftables
+Installed-Size: 159
+Depends: openmediavault (>= 8.7.1), podman, catatonit, nftables
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-filebrowser/openmediavault-filebrowser_8.0.7-4_all.deb
-Size: 19928
-SHA256: 3832f028212a640cc2b1b544f947b1c5c3681eb38d6469378fff903c9b425517
-SHA1: 14518034e8ad1d7447fec2d82b650b34fcf714d7
-MD5sum: 65d84355c2185ad99e2788fe70c340b7
+Filename: pool/main/o/openmediavault-filebrowser/openmediavault-filebrowser_8.0.8-1_all.deb
+Size: 19710
+SHA256: f5688e64088a5f165a21321e83b71feade39d2f35552dd5cf6add9b0cb50d8dd
+SHA1: 8006d1d35164cf6ef9c0904158c126431552df4d
+MD5sum: b87e7abd60bf658215fcc1ffa0c936dd
 Description: openmediavault File Browser plugin
  File Browser provides a file managing interface within a specified
  directory and it can be used to upload, delete, preview, rename and
