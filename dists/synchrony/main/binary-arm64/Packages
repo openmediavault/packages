@@ -18,7 +18,7 @@ Description: folder synchronization with OneDrive
  storage.
 
 Package: openmediavault
-Version: 8.8.0-1
+Version: 8.8.0-2
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 19522
@@ -27,11 +27,11 @@ Conflicts: cloud-init, gdm3, lightdm, lxdm, sddm, slim, wdm, xdm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault/openmediavault_8.8.0-1_all.deb
-Size: 8497068
-SHA256: 471a07f78fea4da74cdaf23b4f6e0f1f96b291bd972540885ebd7b9ae8ffb703
-SHA1: a39aa7cef9e0ce669c4dd45129d0e93ac9ad3c8a
-MD5sum: d2180d7d8de1bcbed45f9076f2b348bd
+Filename: pool/main/o/openmediavault/openmediavault_8.8.0-2_all.deb
+Size: 8497018
+SHA256: 617900906453b748404c156f918978a60a2620c9db71394f0811eed63f5c97dd
+SHA1: 0a2e0aafe4b4212bd40d5cbf5051ee22ca03765d
+MD5sum: 80ddabc62d2c18aed4784aa156197d2a
 Description: openmediavault - The open network attached storage solution
  openmediavault is a small and simple to use network attached storage system
  with a smart WebGUI.
@@ -114,19 +114,19 @@ Description: openmediavault Bcache plugin
 Plugin-Section: filesystems
 
 Package: openmediavault-clamav
-Version: 8.0.4-1
+Version: 8.0.4-2
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 408
+Installed-Size: 409
 Depends: openmediavault (>= 8.8.0), clamav-daemon (>= 0.102), clamav-freshclam, clamdscan
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: utils
-Filename: pool/main/o/openmediavault-clamav/openmediavault-clamav_8.0.4-1_all.deb
-Size: 55342
-SHA256: 27608880277c7166dfe281cf7adf9e1b6e84a90413fc206e28854e6469cfd88c
-SHA1: fa9564c7bb7e49d42671e1bac304abb7262eb9da
-MD5sum: 70d50b2053704511d54d17e11949f0fd
+Filename: pool/main/o/openmediavault-clamav/openmediavault-clamav_8.0.4-2_all.deb
+Size: 55370
+SHA256: 6ff337ad66d66c7b0e014382858c5ecd1cbb9f8afd11fa89f44cc2b9be97e54a
+SHA1: 1df2cc638c21cd3188099f123f2c0c0a74440b6f
+MD5sum: 586efb3e5a6576c760b45e8c7c45a3d9
 Description: openmediavault ClamAV plugin
  Clam AntiVirus is an anti-virus toolkit for Unix.
 Plugin-Section: utilities
