@@ -297,7 +297,7 @@ Description: openmediavault Logical Volume Manager (LVM2) plugin
 Plugin-Section: filesystems
 
 Package: openmediavault-md
-Version: 8.1.9-1
+Version: 8.1.9-2
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 285
@@ -305,11 +305,11 @@ Depends: openmediavault (>= 8.8.1), mdadm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-md/openmediavault-md_8.1.9-1_all.deb
-Size: 33648
-SHA256: beedb9731f83223488a4cb2b4650045dc95cbe32e765a5b07c25a66fdf45a232
-SHA1: a76d6b66767446cdd43a1dbd96d274fa8913ed3a
-MD5sum: 4992cdb2ca6d7a8596e6a97e555d52d5
+Filename: pool/main/o/openmediavault-md/openmediavault-md_8.1.9-2_all.deb
+Size: 33678
+SHA256: 9ce6faf3e5f09bc2353720ee5f6b4fa9a259fc3def1a7613a448c1e94531dca0
+SHA1: ab38dba939a021741911671afa3d3edd7c84b6d9
+MD5sum: 00312aef13fcd5e87eeab8598864dc4e
 Description: openmediavault Linux MD (Software RAID) plugin
  This plugin is used to create, manage, and monitor Linux MD (Multiple
  Device) devices.
