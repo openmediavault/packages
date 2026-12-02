@@ -18,39 +18,39 @@ Description: folder synchronization with OneDrive
  storage.
 
 Package: openmediavault
-Version: 8.8.0-2
+Version: 8.8.1-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 19522
+Installed-Size: 19541
 Depends: php-fpm, libpam-modules, php-json, dpkg, patch, dash, mawk | gawk, php-cgi, php-cli, php-mbstring, php-pam, sudo, ethtool, python3-dialog, python3-samba, acl, iproute2, xfsprogs, jfsutils, ntfs-3g, wsdd-server, sdparm, mdadm, postfix, libsasl2-modules, bsd-mailx, python3-dbus, linux-cpupower, rsyslog, logrotate, smartmontools, openssl, openssh-server, uuid, tzdata, nfs-kernel-server, lsb-release, sshpass, grep, zstd, wget, util-linux, samba, samba-common-bin, rsync, apt-utils, netplan.io, avahi-daemon, libnss-mdns, iptables, monit, beep, php-bcmath, sed, gdisk, rrdtool, collectd, cron, anacron, quota, php-xml, login, quotatool, whiptail, lvm2, ca-certificates, libc-bin, findutils, coreutils, xmlstarlet, mount, parted, bash, diffutils, lsof, gnupg, rrdcached, locales, nginx, bash-completion, python3, f2fs-tools, python3-apt, wpasupplicant, systemd, systemd-sysv, btrfs-progs, jc, samba-vfs-modules, pciutils, python3-pyudev, python3-natsort, jq, chrony, python3-netifaces, udev, python3-lxml, openmediavault-salt (>= 8.1.0), libnss-myhostname, php-yaml, python3-click, python3-cached-property, python3-polib, libnss-systemd, libnss-resolve, debian-archive-keyring, openmediavault-keyring, systemd-resolved, python3-packaging, unattended-upgrades, apt-listchanges, apticron, debconf (>= 0.5) | debconf-2.0
 Conflicts: cloud-init, gdm3, lightdm, lxdm, sddm, slim, wdm, xdm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault/openmediavault_8.8.0-2_all.deb
-Size: 8497018
-SHA256: 617900906453b748404c156f918978a60a2620c9db71394f0811eed63f5c97dd
-SHA1: 0a2e0aafe4b4212bd40d5cbf5051ee22ca03765d
-MD5sum: 80ddabc62d2c18aed4784aa156197d2a
+Filename: pool/main/o/openmediavault/openmediavault_8.8.1-1_all.deb
+Size: 8501398
+SHA256: c46c6dacef99ade4beeac121b6a31d86b729bebf3f5d98e2d833100ee21b825f
+SHA1: ac0113eeff3acca8c4a31f2aa453b3df5b1a6bbc
+MD5sum: 3cf6a28f71cf108cc0ba3815963e745a
 Description: openmediavault - The open network attached storage solution
  openmediavault is a small and simple to use network attached storage system
  with a smart WebGUI.
 
 Package: openmediavault-2fa-emailotp
-Version: 8.0.2-1
+Version: 8.0.3-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 162
-Depends: openmediavault (>= 8.6.0)
+Installed-Size: 171
+Depends: openmediavault (>= 8.8.1)
 Conflicts: openmediavault-2fa-totp
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-2fa-emailotp/openmediavault-2fa-emailotp_8.0.2-1_all.deb
-Size: 17774
-SHA256: a0379cde984c8132ae8159a32ed53cbb95de430f2cbb050ca2a21eb6805c933f
-SHA1: 2e55c6e0daaa32d26b9c2fe77383afbd4a7b79fd
-MD5sum: 9bb7ef66bdae2d9fa6a1028a6ee4756e
+Filename: pool/main/o/openmediavault-2fa-emailotp/openmediavault-2fa-emailotp_8.0.3-1_all.deb
+Size: 19624
+SHA256: b8e6f2758f8356e16ba3bdeaa01c2f8744fa4b643817fa98d719c8175fa079cd
+SHA1: 589536375e414388f8d58b495fb2ad68e8dc4904
+MD5sum: ccda718b87d8e7f49675b4d33068f81e
 Description: openmediavault two-factor authentication (2FA) with email OTP plugin
  Sends a one-time password (OTP) via email as a second factor
  authentication for the UI. Requires notifications to be enabled and the user
@@ -58,20 +58,20 @@ Description: openmediavault two-factor authentication (2FA) with email OTP plugi
 Plugin-Section: administration
 
 Package: openmediavault-2fa-totp
-Version: 8.0.3-1
+Version: 8.0.4-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 186
-Depends: openmediavault (>= 8.6.0)
+Installed-Size: 188
+Depends: openmediavault (>= 8.8.1)
 Conflicts: openmediavault-2fa-emailotp
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-2fa-totp/openmediavault-2fa-totp_8.0.3-1_all.deb
-Size: 24204
-SHA256: a67662cdb2c3709b8bb21f4583bdac2682d8ff2dd1964c991770eb542b54a1ca
-SHA1: 402f1a17e445e7b54df588e7b86a33e9de5ecf52
-MD5sum: a65d36d20762ef7524b905eb747163e8
+Filename: pool/main/o/openmediavault-2fa-totp/openmediavault-2fa-totp_8.0.4-1_all.deb
+Size: 25040
+SHA256: 5bdc3521142e9bc273ec0fe2edf1298705693fefc08d0d6acffa45bebaa9209c
+SHA1: 1874c5abd7cd2a08e97550cacc22ab97604fd6d3
+MD5sum: 89b10b0a0e6183be09decc086227d0db
 Description: openmediavault two-factor authentication (2FA) with TOTP plugin
  Provides RFC 6238 time-based one-time passwords (TOTP) as second
  factor authentication for the UI.
@@ -114,19 +114,19 @@ Description: openmediavault Bcache plugin
 Plugin-Section: filesystems
 
 Package: openmediavault-clamav
-Version: 8.0.4-2
+Version: 8.0.5-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 409
-Depends: openmediavault (>= 8.8.0), clamav-daemon (>= 0.102), clamav-freshclam, clamdscan
+Depends: openmediavault (>= 8.8.1), clamav-daemon (>= 0.102), clamav-freshclam, clamdscan
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: utils
-Filename: pool/main/o/openmediavault-clamav/openmediavault-clamav_8.0.4-2_all.deb
-Size: 55370
-SHA256: 6ff337ad66d66c7b0e014382858c5ecd1cbb9f8afd11fa89f44cc2b9be97e54a
-SHA1: 1df2cc638c21cd3188099f123f2c0c0a74440b6f
-MD5sum: 586efb3e5a6576c760b45e8c7c45a3d9
+Filename: pool/main/o/openmediavault-clamav/openmediavault-clamav_8.0.5-1_all.deb
+Size: 55658
+SHA256: f7517b86f90d79d32a18822465c124ddb0415c06d3b2ec49b887669acfb82c2a
+SHA1: 808aac277143db58b9edb7fbd0a0433c02d05e54
+MD5sum: 5d36ee1897e8ba9daf94530ba8b8771e
 Description: openmediavault ClamAV plugin
  Clam AntiVirus is an anti-virus toolkit for Unix.
 Plugin-Section: utilities
@@ -174,19 +174,19 @@ Description: openmediavault environment variables plugin
 Plugin-Section: monitoring
 
 Package: openmediavault-filebrowser
-Version: 8.0.8-1
+Version: 8.0.9-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 159
-Depends: openmediavault (>= 8.7.1), podman, catatonit, nftables
+Installed-Size: 164
+Depends: openmediavault (>= 8.8.1), podman, catatonit, nftables
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-filebrowser/openmediavault-filebrowser_8.0.8-1_all.deb
-Size: 19710
-SHA256: f5688e64088a5f165a21321e83b71feade39d2f35552dd5cf6add9b0cb50d8dd
-SHA1: 8006d1d35164cf6ef9c0904158c126431552df4d
-MD5sum: b87e7abd60bf658215fcc1ffa0c936dd
+Filename: pool/main/o/openmediavault-filebrowser/openmediavault-filebrowser_8.0.9-1_all.deb
+Size: 20652
+SHA256: c4b272bce2390e7dad52a5afdda8591a800b01d213e17d2ba95173899c008673
+SHA1: 7a6fbe17297af40833e19634bd74902b3f58da6d
+MD5sum: 079ab6844030cf90e2990819c96c1f65
 Description: openmediavault File Browser plugin
  File Browser provides a file managing interface within a specified
  directory and it can be used to upload, delete, preview, rename and
@@ -297,19 +297,19 @@ Description: openmediavault Logical Volume Manager (LVM2) plugin
 Plugin-Section: filesystems
 
 Package: openmediavault-md
-Version: 8.1.8-1
+Version: 8.1.9-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 284
-Depends: openmediavault (>= 8.8.0), mdadm
+Installed-Size: 285
+Depends: openmediavault (>= 8.8.1), mdadm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-md/openmediavault-md_8.1.8-1_all.deb
-Size: 33596
-SHA256: c04f8554025f79a76c0c62d80f2f5d69f61d6f4a0ba20f8115a1aaa44a0673cc
-SHA1: a0bfbf1db49203c97b7ec66da4c059c662ff693f
-MD5sum: f191382f645389c37f864fad796eba28
+Filename: pool/main/o/openmediavault-md/openmediavault-md_8.1.9-1_all.deb
+Size: 33648
+SHA256: beedb9731f83223488a4cb2b4650045dc95cbe32e765a5b07c25a66fdf45a232
+SHA1: a76d6b66767446cdd43a1dbd96d274fa8913ed3a
+MD5sum: 4992cdb2ca6d7a8596e6a97e555d52d5
 Description: openmediavault Linux MD (Software RAID) plugin
  This plugin is used to create, manage, and monitor Linux MD (Multiple
  Device) devices.
@@ -336,19 +336,19 @@ Description: openmediavault Network UPS Tools (NUT) plugin
 Plugin-Section: admin
 
 Package: openmediavault-onedrive
-Version: 8.0.1-1
+Version: 8.0.2-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 241
-Depends: openmediavault (>= 8.3.1), onedrive (>= 2.5.2), sudo
+Installed-Size: 246
+Depends: openmediavault (>= 8.8.1), onedrive (>= 2.5.2), sudo
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-onedrive/openmediavault-onedrive_8.0.1-1_all.deb
-Size: 28490
-SHA256: 6b5812de5c7ce10f5fbbddf4c2253ec7ef7d9e586db6757dd7214f31f3cbbb67
-SHA1: 846df381362850ae58621856721b585080fdb904
-MD5sum: 7890d080840cdf7b336ad7faf39c7a6f
+Filename: pool/main/o/openmediavault-onedrive/openmediavault-onedrive_8.0.2-1_all.deb
+Size: 29754
+SHA256: b36dffb81f4283411544171d578138328d6ec51c8626ecd4106b696bd0a3587d
+SHA1: 9fd55f4852f8ca981e22bb862b703bebd2cbefb6
+MD5sum: 5b4725592a83ec0e127cd24a2c44a2a4
 Description: openmediavault OneDrive plugin
  OneDrive is the cloud storage system of Microsoft. This plugin
  is synchronizing a shared folder with OneDrive cloud storage.
@@ -356,20 +356,20 @@ Plugin-Architecture: amd64, arm64, armhf, i386
 Plugin-Section: utilities
 
 Package: openmediavault-owntone
-Version: 8.0.1-1
+Version: 8.0.2-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 168
-Depends: openmediavault (>= 8.3.1), podman
+Installed-Size: 172
+Depends: openmediavault (>= 8.8.1), podman
 Conflicts: openmediavault-owntone (<< 7.1.0)
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: sound
-Filename: pool/main/o/openmediavault-owntone/openmediavault-owntone_8.0.1-1_all.deb
-Size: 25004
-SHA256: b47742eb730003ed9646b6f81350a552bd0b0b265763f150ddcca4064789ec81
-SHA1: a1fe114c9b335a8396c9aaf4473b9967e70a7eb2
-MD5sum: 6bf569d3f99f4a19147d71fdbbe9e6e3
+Filename: pool/main/o/openmediavault-owntone/openmediavault-owntone_8.0.2-1_all.deb
+Size: 25500
+SHA256: c48ed57b49921e6776d8dd50f7a3364dbe3bc690ac7a2cce4ed9d5931abd8e9f
+SHA1: 7faf8d4c1745e9f5343cb37894cb99057b76e1b4
+MD5sum: 69d1005d0793c8e7cbeeedb3f7947243
 Description: openmediavault OwnTone plugin
  OwnTone is a DAAP (iTunes), MPD (Music Player Daemon) and RSP (Roku)
  media server.
@@ -516,19 +516,19 @@ Description: openmediavault TFTP-Server plugin
 Plugin-Section: sharing
 
 Package: openmediavault-usbbackup
-Version: 8.0.2-1
+Version: 8.0.3-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 291
-Depends: smartmontools, rsync, openmediavault (>= 8.5.10)
+Installed-Size: 297
+Depends: smartmontools, rsync, openmediavault (>= 8.8.1)
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-usbbackup/openmediavault-usbbackup_8.0.2-1_all.deb
-Size: 43212
-SHA256: f9eb34f12a6d8d480180c5d0c3cd18cc87239553e9702d6e62fdff09d6c1bc01
-SHA1: 17a333981e99ff1dc864cee15dc270da7f167d27
-MD5sum: 52abebe30cadbd96a26ca5588e268911
+Filename: pool/main/o/openmediavault-usbbackup/openmediavault-usbbackup_8.0.3-1_all.deb
+Size: 44094
+SHA256: c907becfe9c1de9623d3b0fc5723e85ff9db377084d8d28eab45368d9ff31255
+SHA1: 2d7f41a9f61a46c5189bb45fc3994c1118a164ee
+MD5sum: 98039877f750a7db20d82308af8a963f
 Description: openmediavault USB/eSATA/SAS/SD backup plugin
  Automatically synchronise a shared folder to an USB/eSATA/SAS/SD device
  and vice verse when it is plugged in.
