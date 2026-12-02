@@ -174,7 +174,7 @@ Description: openmediavault environment variables plugin
 Plugin-Section: monitoring
 
 Package: openmediavault-filebrowser
-Version: 8.0.9-1
+Version: 8.0.9-2
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 164
@@ -182,11 +182,11 @@ Depends: openmediavault (>= 8.8.1), podman, catatonit, nftables
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-filebrowser/openmediavault-filebrowser_8.0.9-1_all.deb
-Size: 20652
-SHA256: c4b272bce2390e7dad52a5afdda8591a800b01d213e17d2ba95173899c008673
-SHA1: 7a6fbe17297af40833e19634bd74902b3f58da6d
-MD5sum: 079ab6844030cf90e2990819c96c1f65
+Filename: pool/main/o/openmediavault-filebrowser/openmediavault-filebrowser_8.0.9-2_all.deb
+Size: 20648
+SHA256: 4bddf4348a1025d7b039c3b94492b43957f9e8994fbf4e8fcc1ba10ff9519282
+SHA1: daf6c0a5ca264246faf935e76955ee21138e98ca
+MD5sum: 1fd3c01f436a97c490798fa651e06d07
 Description: openmediavault File Browser plugin
  File Browser provides a file managing interface within a specified
  directory and it can be used to upload, delete, preview, rename and
