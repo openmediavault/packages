@@ -336,19 +336,19 @@ Description: openmediavault Network UPS Tools (NUT) plugin
 Plugin-Section: admin
 
 Package: openmediavault-onedrive
-Version: 8.0.2-1
+Version: 8.0.2-2
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 246
+Installed-Size: 247
 Depends: openmediavault (>= 8.8.1), onedrive (>= 2.5.2), sudo
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-onedrive/openmediavault-onedrive_8.0.2-1_all.deb
+Filename: pool/main/o/openmediavault-onedrive/openmediavault-onedrive_8.0.2-2_all.deb
 Size: 29754
-SHA256: b36dffb81f4283411544171d578138328d6ec51c8626ecd4106b696bd0a3587d
-SHA1: 9fd55f4852f8ca981e22bb862b703bebd2cbefb6
-MD5sum: 5b4725592a83ec0e127cd24a2c44a2a4
+SHA256: 1501016f8405cc4a0c2af5d1311131fa328158a7d784fc0fe9ab6777fea4b68d
+SHA1: aec15755d7a4759238daf2ef7537768c55f52cd1
+MD5sum: f92a1ca4a92baeb7870c4ca93e1585de
 Description: openmediavault OneDrive plugin
  OneDrive is the cloud storage system of Microsoft. This plugin
  is synchronizing a shared folder with OneDrive cloud storage.
@@ -356,7 +356,7 @@ Plugin-Architecture: amd64, arm64, armhf, i386
 Plugin-Section: utilities
 
 Package: openmediavault-owntone
-Version: 8.0.2-1
+Version: 8.0.2-2
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 172
@@ -365,11 +365,11 @@ Conflicts: openmediavault-owntone (<< 7.1.0)
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: sound
-Filename: pool/main/o/openmediavault-owntone/openmediavault-owntone_8.0.2-1_all.deb
-Size: 25500
-SHA256: c48ed57b49921e6776d8dd50f7a3364dbe3bc690ac7a2cce4ed9d5931abd8e9f
-SHA1: 7faf8d4c1745e9f5343cb37894cb99057b76e1b4
-MD5sum: 69d1005d0793c8e7cbeeedb3f7947243
+Filename: pool/main/o/openmediavault-owntone/openmediavault-owntone_8.0.2-2_all.deb
+Size: 25498
+SHA256: 76a1d9e4d905c25b3516815dfc9efadd58f61b4a792e311cd2d63731c814adf6
+SHA1: b1885675367cd1903743bc6805f283176f45330c
+MD5sum: 7649478647766a072567e30f7dc7da1e
 Description: openmediavault OwnTone plugin
  OwnTone is a DAAP (iTunes), MPD (Music Player Daemon) and RSP (Roku)
  media server.
@@ -516,7 +516,7 @@ Description: openmediavault TFTP-Server plugin
 Plugin-Section: sharing
 
 Package: openmediavault-usbbackup
-Version: 8.0.3-1
+Version: 8.0.3-2
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 297
@@ -524,11 +524,11 @@ Depends: smartmontools, rsync, openmediavault (>= 8.8.1)
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-usbbackup/openmediavault-usbbackup_8.0.3-1_all.deb
-Size: 44094
-SHA256: c907becfe9c1de9623d3b0fc5723e85ff9db377084d8d28eab45368d9ff31255
-SHA1: 2d7f41a9f61a46c5189bb45fc3994c1118a164ee
-MD5sum: 98039877f750a7db20d82308af8a963f
+Filename: pool/main/o/openmediavault-usbbackup/openmediavault-usbbackup_8.0.3-2_all.deb
+Size: 44096
+SHA256: b4025bf195dc35136306109c4f5b9d42966d051ab1e9ac97245a699b90c16bf3
+SHA1: d9df1ac8dd6b53ffad915d4e05e62d654aede3bb
+MD5sum: 849d633659e1b40f6777217d75f487db
 Description: openmediavault USB/eSATA/SAS/SD backup plugin
  Automatically synchronise a shared folder to an USB/eSATA/SAS/SD device
  and vice verse when it is plugged in.
