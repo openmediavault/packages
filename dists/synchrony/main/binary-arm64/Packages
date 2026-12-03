@@ -18,20 +18,20 @@ Description: folder synchronization with OneDrive
  storage.
 
 Package: openmediavault
-Version: 8.8.1-1
+Version: 8.8.2-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 19541
+Installed-Size: 19547
 Depends: php-fpm, libpam-modules, php-json, dpkg, patch, dash, mawk | gawk, php-cgi, php-cli, php-mbstring, php-pam, sudo, ethtool, python3-dialog, python3-samba, acl, iproute2, xfsprogs, jfsutils, ntfs-3g, wsdd-server, sdparm, mdadm, postfix, libsasl2-modules, bsd-mailx, python3-dbus, linux-cpupower, rsyslog, logrotate, smartmontools, openssl, openssh-server, uuid, tzdata, nfs-kernel-server, lsb-release, sshpass, grep, zstd, wget, util-linux, samba, samba-common-bin, rsync, apt-utils, netplan.io, avahi-daemon, libnss-mdns, iptables, monit, beep, php-bcmath, sed, gdisk, rrdtool, collectd, cron, anacron, quota, php-xml, login, quotatool, whiptail, lvm2, ca-certificates, libc-bin, findutils, coreutils, xmlstarlet, mount, parted, bash, diffutils, lsof, gnupg, rrdcached, locales, nginx, bash-completion, python3, f2fs-tools, python3-apt, wpasupplicant, systemd, systemd-sysv, btrfs-progs, jc, samba-vfs-modules, pciutils, python3-pyudev, python3-natsort, jq, chrony, python3-netifaces, udev, python3-lxml, openmediavault-salt (>= 8.1.0), libnss-myhostname, php-yaml, python3-click, python3-cached-property, python3-polib, libnss-systemd, libnss-resolve, debian-archive-keyring, openmediavault-keyring, systemd-resolved, python3-packaging, unattended-upgrades, apt-listchanges, apticron, debconf (>= 0.5) | debconf-2.0
 Conflicts: cloud-init, gdm3, lightdm, lxdm, sddm, slim, wdm, xdm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault/openmediavault_8.8.1-1_all.deb
-Size: 8501398
-SHA256: c46c6dacef99ade4beeac121b6a31d86b729bebf3f5d98e2d833100ee21b825f
-SHA1: ac0113eeff3acca8c4a31f2aa453b3df5b1a6bbc
-MD5sum: 3cf6a28f71cf108cc0ba3815963e745a
+Filename: pool/main/o/openmediavault/openmediavault_8.8.2-1_all.deb
+Size: 8501850
+SHA256: 6619b716652fc51fb257470d0936058f0336fa032342e1213c14b28815d015e5
+SHA1: 55922daf13ef7a97c78dcb187b41c2667567da6c
+MD5sum: cae5eefa50ccb34d25faafce8f8247a9
 Description: openmediavault - The open network attached storage solution
  openmediavault is a small and simple to use network attached storage system
  with a smart WebGUI.
@@ -174,21 +174,21 @@ Description: openmediavault environment variables plugin
 Plugin-Section: monitoring
 
 Package: openmediavault-filebrowser
-Version: 8.0.9-2
+Version: 8.0.10-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 164
-Depends: openmediavault (>= 8.8.1), podman, catatonit, nftables
+Depends: openmediavault (>= 8.8.2), podman (>= 5.0), catatonit, nftables
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-filebrowser/openmediavault-filebrowser_8.0.9-2_all.deb
-Size: 20648
-SHA256: 4bddf4348a1025d7b039c3b94492b43957f9e8994fbf4e8fcc1ba10ff9519282
-SHA1: daf6c0a5ca264246faf935e76955ee21138e98ca
-MD5sum: 1fd3c01f436a97c490798fa651e06d07
-Description: openmediavault File Browser plugin
- File Browser provides a file managing interface within a specified
+Filename: pool/main/o/openmediavault-filebrowser/openmediavault-filebrowser_8.0.10-1_all.deb
+Size: 21044
+SHA256: d7c05dabb973749fe355ca6f966d868b9d4ad278d5a92592d6b32070281670d5
+SHA1: 802d0a035c790b1687f570d76b5ce79e0df5f17d
+MD5sum: e1e8aff2dd7e291caa72820fb1f43cbf
+Description: openmediavault FileBrowser plugin
+ FileBrowser provides a file managing interface within a specified
  directory and it can be used to upload, delete, preview, rename and
  edit your files.
 Plugin-Architecture: amd64, arm64
@@ -336,19 +336,19 @@ Description: openmediavault Network UPS Tools (NUT) plugin
 Plugin-Section: admin
 
 Package: openmediavault-onedrive
-Version: 8.0.2-2
+Version: 8.0.3-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 247
-Depends: openmediavault (>= 8.8.1), onedrive (>= 2.5.2), sudo
+Depends: openmediavault (>= 8.8.2), onedrive (>= 2.5.2), sudo
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-onedrive/openmediavault-onedrive_8.0.2-2_all.deb
-Size: 29754
-SHA256: 1501016f8405cc4a0c2af5d1311131fa328158a7d784fc0fe9ab6777fea4b68d
-SHA1: aec15755d7a4759238daf2ef7537768c55f52cd1
-MD5sum: f92a1ca4a92baeb7870c4ca93e1585de
+Filename: pool/main/o/openmediavault-onedrive/openmediavault-onedrive_8.0.3-1_all.deb
+Size: 29822
+SHA256: 15840f685febc624d4f4d0bbef764c58295e80c383a7c4e11fcd3d04cfe13a0b
+SHA1: 02821e33003eb2129cf55c27cfa38dbbd456c561
+MD5sum: c282666a39a653270dc6690f2170579e
 Description: openmediavault OneDrive plugin
  OneDrive is the cloud storage system of Microsoft. This plugin
  is synchronizing a shared folder with OneDrive cloud storage.
@@ -356,20 +356,20 @@ Plugin-Architecture: amd64, arm64, armhf, i386
 Plugin-Section: utilities
 
 Package: openmediavault-owntone
-Version: 8.0.2-2
+Version: 8.0.3-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 172
-Depends: openmediavault (>= 8.8.1), podman
+Installed-Size: 174
+Depends: openmediavault (>= 8.8.2), podman (>= 5.0)
 Conflicts: openmediavault-owntone (<< 7.1.0)
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: sound
-Filename: pool/main/o/openmediavault-owntone/openmediavault-owntone_8.0.2-2_all.deb
-Size: 25498
-SHA256: 76a1d9e4d905c25b3516815dfc9efadd58f61b4a792e311cd2d63731c814adf6
-SHA1: b1885675367cd1903743bc6805f283176f45330c
-MD5sum: 7649478647766a072567e30f7dc7da1e
+Filename: pool/main/o/openmediavault-owntone/openmediavault-owntone_8.0.3-1_all.deb
+Size: 26094
+SHA256: c6a10bacd09832978ab397c3ebb57ae45fb2e9797a1566e245f427355d4517e6
+SHA1: 00729a4f8b9d725735b37daf35f3f7973661857a
+MD5sum: 80fa657390268578cd3a35c7dd8225db
 Description: openmediavault OwnTone plugin
  OwnTone is a DAAP (iTunes), MPD (Music Player Daemon) and RSP (Roku)
  media server.
@@ -377,19 +377,19 @@ Plugin-Architecture: amd64, armhf, arm64
 Plugin-Section: multimedia
 
 Package: openmediavault-photoprism
-Version: 8.0.4-1
+Version: 8.0.5-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 212
-Depends: openmediavault (>= 8.5.11), podman, catatonit, nftables
+Installed-Size: 214
+Depends: openmediavault (>= 8.8.2), podman (>= 5.0), catatonit, nftables
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: graphics
-Filename: pool/main/o/openmediavault-photoprism/openmediavault-photoprism_8.0.4-1_all.deb
-Size: 26568
-SHA256: 22f1ad2459cdea8b02bdba412776ead2a585d19c242c88b8540fcff8f8266f10
-SHA1: eb6f96902ba3426d44203033ef4ca1208c9d0359
-MD5sum: b615c88ab5e1630b42298c554f8adeef
+Filename: pool/main/o/openmediavault-photoprism/openmediavault-photoprism_8.0.5-1_all.deb
+Size: 27628
+SHA256: 3b21c6b13cf3cf210c6b171ec8af9804065ff3f771ce8a6b8b03a2650f04becf
+SHA1: 1aa85052b234421040e1453a4faa65ef05a4a7d9
+MD5sum: d5f67187e92e2e1e40d4ed761cabe2a9
 Description: openmediavault PhotoPrism plugin
  PhotoPrism® is an AI-powered app for browsing, organizing & sharing your
  photo collection.
@@ -556,19 +556,19 @@ Description: openmediavault Workbench preferences
 Plugin-Section: administration
 
 Package: openmediavault-wetty
-Version: 8.1.0-2
+Version: 8.1.1-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 148
-Depends: openmediavault (>= 8.3.1), podman, catatonit, nftables
+Depends: openmediavault (>= 8.8.2), podman (>= 5.0), catatonit, nftables
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-wetty/openmediavault-wetty_8.1.0-2_all.deb
-Size: 15196
-SHA256: 668cd44a136d71688a799cceeb14ec3aa4c6af518f84767798ba7cc0a057c114
-SHA1: 9df9c0aa396bfda22ab3201a5da5acdd187967e8
-MD5sum: d2c484c371fc390bde2d9513436dd4db
+Filename: pool/main/o/openmediavault-wetty/openmediavault-wetty_8.1.1-1_all.deb
+Size: 15724
+SHA256: 999ff731989d5d5e8f02b2edf99c3acf447f9dbe9cc59a5dfd8a621aeb9d74c7
+SHA1: 2932dcd7e622bf70ed662c6bf64d52290c883682
+MD5sum: fe1bf973db02218cc8f208b58b6beeca
 Description: openmediavault WeTTY (Web + TTY) plugin
  Terminal access in browser over HTTP/HTTPS.
 Plugin-Architecture: amd64, arm64
