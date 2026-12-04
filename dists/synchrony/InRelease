@@ -5,18 +5,18 @@ Origin: openmediavault.org archive
 Label: openmediavault.org archive
 Suite: synchrony
 Codename: synchrony
-Date: Thu, 03 Dec 2026 07:50:37 UTC
+Date: Fri, 04 Dec 2026 11:38:43 UTC
 Architectures: amd64 arm64
 Components: main partner
 Description: openmediavault 8 (Synchrony)
 MD5Sum:
- d6390302f64d416b42a321859f63eba4 29597 main/binary-amd64/Packages
- 00785aaa3ddb6223336df884de240515 9460 main/binary-amd64/Packages.gz
+ e2d66cfa08f0cd35f510a18a8b84edf5 29597 main/binary-amd64/Packages
+ 373e4cbf5447bbf4295dfcea8b5fc71f 9462 main/binary-amd64/Packages.gz
  808b48e8a9b7984a958b44cde62d53df 166 main/binary-amd64/Release
  f941f46b17825e4542316c719cb834a6 648 main/debian-installer/binary-amd64/Packages
  a65c76b87853b1cdd26ea379fe8872d1 407 main/debian-installer/binary-amd64/Packages.gz
- 2ea1b0e35eaf95f19fab82d5db784377 29597 main/binary-arm64/Packages
- 957e21424d10917296087fb9fd954737 9461 main/binary-arm64/Packages.gz
+ 898fbb488d07faaf7ef97a6ac1cbd2f4 29597 main/binary-arm64/Packages
+ 125544ed656572216fca53afaa91fe4b 9461 main/binary-arm64/Packages.gz
  8444ab5529de45bb52098828da7b7c16 166 main/binary-arm64/Release
  f941f46b17825e4542316c719cb834a6 648 main/debian-installer/binary-arm64/Packages
  a65c76b87853b1cdd26ea379fe8872d1 407 main/debian-installer/binary-arm64/Packages.gz
@@ -33,13 +33,13 @@ MD5Sum:
  7029066c27ac6f5ef18d660d5741979a 20 partner/source/Sources.gz
  14f10aa4e2d56c7b9ca558b987831ea8 170 partner/source/Release
 SHA1:
- fa6746555e5b1a6f10fcc26da52e75bbfff8592a 29597 main/binary-amd64/Packages
- 67e0703f8b573d062c8e1041f0e6f1dbfc6cb4c1 9460 main/binary-amd64/Packages.gz
+ df6c87cffc660725457877f2e905e8fd0415d4b5 29597 main/binary-amd64/Packages
+ 848e466608c97a692581656be86d27076ba4ecd4 9462 main/binary-amd64/Packages.gz
  94c52f7dc728c471c6a657790d6e79f6f3b2272b 166 main/binary-amd64/Release
  cff7ffeae6e8819f3ca5858059e1772ca57ea99e 648 main/debian-installer/binary-amd64/Packages
  ed543b19e365ae6782026c74cff51214c7af5c6d 407 main/debian-installer/binary-amd64/Packages.gz
- 22c46b1012844802b3247ae8afc28fb88bdfe047 29597 main/binary-arm64/Packages
- 92849708dd42888efc61a2923ffebcfec7812ee5 9461 main/binary-arm64/Packages.gz
+ 42e7eb2c17a49d5b963049a09b1d68fc8500208b 29597 main/binary-arm64/Packages
+ 963549733c53c0f33e148707305079867b8c2206 9461 main/binary-arm64/Packages.gz
  e633755551b39cf41d1682e644f8c0e65e050775 166 main/binary-arm64/Release
  cff7ffeae6e8819f3ca5858059e1772ca57ea99e 648 main/debian-installer/binary-arm64/Packages
  ed543b19e365ae6782026c74cff51214c7af5c6d 407 main/debian-installer/binary-arm64/Packages.gz
@@ -56,13 +56,13 @@ SHA1:
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 partner/source/Sources.gz
  808c98da26a17e45414f0ac17180bafc1a90ba86 170 partner/source/Release
 SHA256:
- 57c47be7cc4fbd173c28e8d708c96f588db1b3a7efa9cafcb644b612fa6c942d 29597 main/binary-amd64/Packages
- ac22774fd4b5ca2f5796587726b5fcfc5e42d23a81e28e003e24a85b8a6e2c26 9460 main/binary-amd64/Packages.gz
+ 4e787c6658adc8cd35ab42ce1d273a27e9e4ba9dd700afb51ba143f5c7fd4001 29597 main/binary-amd64/Packages
+ 4214b3d4a59010df6bfad64a517d1b78b1c0e6b25d7c405583d49630e6d7a483 9462 main/binary-amd64/Packages.gz
  12afb2bb70f30686d38c6e6e8a0eba679c328ae36e3accadd1d457c993bd209b 166 main/binary-amd64/Release
  6e416bb1f48b20941c1cecd8651e52b85aba0e460ee96526830f142cbcde750d 648 main/debian-installer/binary-amd64/Packages
  c68f3cc43310b648d115dc3f79866012de133f30e2bb294ff73b6efc86b239b9 407 main/debian-installer/binary-amd64/Packages.gz
- 7e0e216b8d0e489173594a2d975ab9e59d163576e7b8fb568094e4f9c15d6f26 29597 main/binary-arm64/Packages
- 04311494c258ba37a86d27ca770c4aa7cabf27564b9e45444bfacedf7cb59a4f 9461 main/binary-arm64/Packages.gz
+ 8d0cbf88e4bb3b15bb2af42bd64e4d8c6cad8f7654db80d02788d57e0dce71ac 29597 main/binary-arm64/Packages
+ 128b79595adbda9a9ecc67deb0d6a5f03fcbc7952948a4405c30bf1787722c8a 9461 main/binary-arm64/Packages.gz
  624e4bcfd135aef9a08e7d2709e75871fdfb296681c85129169eb5a635ffa7cd 166 main/binary-arm64/Release
  6e416bb1f48b20941c1cecd8651e52b85aba0e460ee96526830f142cbcde750d 648 main/debian-installer/binary-arm64/Packages
  c68f3cc43310b648d115dc3f79866012de133f30e2bb294ff73b6efc86b239b9 407 main/debian-installer/binary-arm64/Packages.gz
@@ -80,19 +80,19 @@ SHA256:
  7c3dacd4f465f84975450aa895107bc310eca8b0b5ebcd6b3e488eb9adecf5b0 170 partner/source/Release
 -----BEGIN PGP SIGNATURE-----
 
-iF0EARECAB0WIQQPa8wXwmv63CfyIQB+emxZLvNdEwUCaxEfTQAKCRB+emxZLvNd
-EylQAKCFIXkuouNjkylpZj1AE/O+xjdBaACeKV3fOdBYMv/ER9bPadtlsIsREzCJ
-AjMEAQEKAB0WIQTWdQbIeOCKlP1+AJQkhj8McWuYCwUCaxEfTQAKCRAkhj8McWuY
-C87sD/45H2ViPId1vk06V5phMaOzj+4Sij1PFaoI4DdZFaMXsjBu9Gpcik8EVhji
-Pr1l7IB5PrEEC7TCUX15GRUVA+Y6EOt8hva9ehioSD7gjzQaE/BkqgFHWK3kLhmS
-rW1ifJ+ca6T+UNXHXRXIjwX6K384iOW4bmN1lV5Wi+BLQB5qWoCkN05kBFwdAc05
-StFBIG7ohLk1JagoPCU1H/NL3LOyH/GEF5p64cVrsAUDXZgX0eqGZ2YB3k/BECF9
-VGSY/9w2DFIIB7IM3c79Kj0cB9QOjWfefo+otigKhU4SLcbzJEoB0AHvBeqXIGRQ
-BjpLaBWcW/fQ5V1jyTP+pDjDBSE06hARlvH0wRVY195w6Ggf4wI9Sm4XCEs13CYi
-p+XCjP0bvrZyDK3JSc0uurJHy6hQKwecJjcUqebtBKHbmjDLBpoGIiGQawBNdVV1
-B2iL72VL9an8MzsYH3CUgNp+86fGT+kFKVY7FbHBTCrzAPvRKVatRIy3x88f2Sjk
-t4ZFf4x71SOMPhaY/NQxtReKNQA2PXzfuEX6J3sza/62GvKPiOxggGraScxaMMqp
-4bX8Xd8q5LtnZruoULuMXWxGZoWQCe5FIWxbwDUrvo+uUze4xBNbDWxOiYPeIJ3s
-qX2groGBW5RmGaNAT3gKW+Ofxw1A1eix3NVGqHDUy7Dv+pQaNw==
-=iV3p
+iF0EARECAB0WIQQPa8wXwmv63CfyIQB+emxZLvNdEwUCaxKmRAAKCRB+emxZLvNd
+E9/oAJ4pU4vu0hChMPqHf6R67a03q41fowCfd6qrTnb04n6zs0a6InXt0oKd8SWJ
+AjMEAQEKAB0WIQTWdQbIeOCKlP1+AJQkhj8McWuYCwUCaxKmRAAKCRAkhj8McWuY
+C3lrD/4ohXspCX+XihO9xTCTnCDGeZSd8xSpRsLucwqnMh89T21MrihiJCCQeo8r
+t6jbUSTQiNjl19c6Mt3DqmYkXheTmXhROxO29VuQITVLP03Fbt78CcAi8fMYUmj7
+cN00FAj+VyRqD/s5wUWhxPbpoHEwJ09gtEfpMoSt3v3R0oGMeDxWH9zkSRe2n+89
+gIoX94MszZhxuv7SGoCcb4SvaEwEQ21ImQQ4yCWQYknjb9u5WYydZXdSaoZMCDnP
+J2PCk4+rFXPMe9rUMErCAwWvrosanQ241Gfv7DiVTxWPpH2pl8r01y5j0BHf9+Zh
+aOYkPtloVj6QfT9H2/6uso+qd4aBk6t7BXeQEnnCHolIssdcbZn1ymDJCFVzdrK4
+hDyxOAVDnfZc6AG4/r0AM/bd5/iUWHd2ODtT9ykEvAR4vDYA1AdJ2jEs2I0tukEn
+vBW19wAOoFupYkIRvI1oTY1yoYajkREf6Jc09uiJE1SS0A5Pn/SOZgoBl5/+eZVw
+YJEerroN19Dsv4sqq0sSwlocmTFvvQOQddQLqsMkPkONhxORIVU41hed3Mi5A+Cz
+YCFfyBLvo/AwqeBakH8wDsfEEh4A6cKlGSgmYELtJqSb8fCvt3DWOJ0wqkEHQGAK
+Lp9z42t6dcmhTlUTASDJ44RJNez8pamV7uHsP9Mw1qez2ZOzbA==
+=SYZm
 -----END PGP SIGNATURE-----
