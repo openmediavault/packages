@@ -18,20 +18,20 @@ Description: folder synchronization with OneDrive
  storage.
 
 Package: openmediavault
-Version: 8.8.4-1
+Version: 8.9.0-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 19555
+Installed-Size: 19657
 Depends: php-fpm, libpam-modules, php-json, dpkg, patch, dash, mawk | gawk, php-cgi, php-cli, php-mbstring, php-pam, sudo, ethtool, python3-dialog, python3-samba, acl, iproute2, xfsprogs, jfsutils, ntfs-3g, wsdd-server, sdparm, mdadm, postfix, libsasl2-modules, bsd-mailx, python3-dbus, linux-cpupower, rsyslog, logrotate, smartmontools, openssl, openssh-server, uuid, tzdata, nfs-kernel-server, lsb-release, sshpass, grep, zstd, wget, util-linux, samba, samba-common-bin, rsync, apt-utils, netplan.io, avahi-daemon, libnss-mdns, iptables, monit, beep, php-bcmath, sed, gdisk, rrdtool, collectd, cron, anacron, quota, php-xml, login, quotatool, whiptail, lvm2, ca-certificates, libc-bin, findutils, coreutils, xmlstarlet, mount, parted, bash, diffutils, lsof, gnupg, rrdcached, locales, nginx, bash-completion, python3, f2fs-tools, python3-apt, wpasupplicant, systemd, systemd-sysv, btrfs-progs, jc, samba-vfs-modules, pciutils, python3-pyudev, python3-natsort, jq, chrony, python3-netifaces, udev, python3-lxml, openmediavault-salt (>= 8.1.0), libnss-myhostname, php-yaml, python3-click, python3-cached-property, python3-polib, libnss-systemd, libnss-resolve, debian-archive-keyring, openmediavault-keyring, systemd-resolved, python3-packaging, unattended-upgrades, apt-listchanges, apticron, debconf (>= 0.5) | debconf-2.0
 Conflicts: cloud-init, gdm3, lightdm, lxdm, sddm, slim, wdm, xdm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault/openmediavault_8.8.4-1_all.deb
-Size: 8504532
-SHA256: a41e408772357d78ee6c2446eb4d972e75e3d57a616ec280d365a6d9abae80c2
-SHA1: d0549be3a1a2522a9da2b73bbe0f616bc6c5b8df
-MD5sum: 5ac42e918bff2ae75a736e3ca3c3e2d8
+Filename: pool/main/o/openmediavault/openmediavault_8.9.0-1_all.deb
+Size: 8508940
+SHA256: 39a4ae0943f56683f29894b589e6607c815f287bb9bda8c343f855ff0f050a90
+SHA1: 02ae041560a3f187cc8205de5c4cb1d72c7229c1
+MD5sum: f9eb54eba9ec2ac16a7b14285a31cc59
 Description: openmediavault - The open network attached storage solution
  openmediavault is a small and simple to use network attached storage system
  with a smart WebGUI.
@@ -96,19 +96,19 @@ Description: openmediavault APT management plugin
 Plugin-Section: utilities
 
 Package: openmediavault-bcache
-Version: 8.0.3-1
+Version: 8.0.4-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 311
-Depends: openmediavault (>= 8.6.0), bcache-tools
+Installed-Size: 315
+Depends: openmediavault (>= 8.9.0), bcache-tools
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-bcache/openmediavault-bcache_8.0.3-1_all.deb
-Size: 31430
-SHA256: 6c76d7d57bbab953b4ea8809684822ff22dbcbcc61dd02e77303f6651deee85a
-SHA1: 9ff0808eccfbcd9d48bf03c5133b0d540fad1c23
-MD5sum: db20580dee8968329b886a5bc91c46e5
+Filename: pool/main/o/openmediavault-bcache/openmediavault-bcache_8.0.4-1_all.deb
+Size: 33160
+SHA256: 462f0b8826c6b6b912063b8344b0b68522648c1223dcafd1ac7b99e046639deb
+SHA1: 904b816c82d02d4bd8a777d1b369269e29dde82c
+MD5sum: 80fee8e6d8a78d4b11ab81e65853932a
 Description: openmediavault Bcache plugin
  Makes it possible to use an SSD as a read/write cache for another block device.
 Plugin-Section: filesystems
@@ -276,19 +276,19 @@ Description: GnuPG archive keys of the openmediavault archive
  contains the archive keys used for that.
 
 Package: openmediavault-lvm2
-Version: 8.0.4-2
+Version: 8.0.5-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 279
-Depends: openmediavault (>= 8.6.0), lvm2
+Installed-Size: 281
+Depends: openmediavault (>= 8.9.0), lvm2
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-lvm2/openmediavault-lvm2_8.0.4-2_all.deb
-Size: 29856
-SHA256: 4e9514d926c5faa4e2b85e2c432667dfadfb711a864494d3a66943ce90bce9be
-SHA1: 47483b7b0f28ff2e0a346975254b8e714f9cf05c
-MD5sum: a31f92412777f4f2776299037479d5a7
+Filename: pool/main/o/openmediavault-lvm2/openmediavault-lvm2_8.0.5-1_all.deb
+Size: 30290
+SHA256: 8c499676288ac68a5ed3ed7f7e2183cbefc658c2eb5424239e710b387e2a76a4
+SHA1: aa0461960a1de141ff7bec080d7e51a36df00992
+MD5sum: f8ff97f8ce3653179e290bd30df69fbe
 Description: openmediavault Logical Volume Manager (LVM2) plugin
  LVM supports enterprise level volume management of disk and disk subsystems
  by grouping arbitrary disks into volume groups. The total capacity of volume
