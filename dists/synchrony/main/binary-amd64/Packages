@@ -18,20 +18,20 @@ Description: folder synchronization with OneDrive
  storage.
 
 Package: openmediavault
-Version: 8.9.0-1
+Version: 8.9.1-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 19657
+Installed-Size: 19663
 Depends: php-fpm, libpam-modules, php-json, dpkg, patch, dash, mawk | gawk, php-cgi, php-cli, php-mbstring, php-pam, sudo, ethtool, python3-dialog, python3-samba, acl, iproute2, xfsprogs, jfsutils, ntfs-3g, wsdd-server, sdparm, mdadm, postfix, libsasl2-modules, bsd-mailx, python3-dbus, linux-cpupower, rsyslog, logrotate, smartmontools, openssl, openssh-server, uuid, tzdata, nfs-kernel-server, lsb-release, sshpass, grep, zstd, wget, util-linux, samba, samba-common-bin, rsync, apt-utils, netplan.io, avahi-daemon, libnss-mdns, iptables, monit, beep, php-bcmath, sed, gdisk, rrdtool, collectd, cron, anacron, quota, php-xml, login, quotatool, whiptail, lvm2, ca-certificates, libc-bin, findutils, coreutils, xmlstarlet, mount, parted, bash, diffutils, lsof, gnupg, rrdcached, locales, nginx, bash-completion, python3, f2fs-tools, python3-apt, wpasupplicant, systemd, systemd-sysv, btrfs-progs, jc, samba-vfs-modules, pciutils, python3-pyudev, python3-natsort, jq, chrony, python3-netifaces, udev, python3-lxml, openmediavault-salt (>= 8.1.0), libnss-myhostname, php-yaml, python3-click, python3-cached-property, python3-polib, libnss-systemd, libnss-resolve, debian-archive-keyring, openmediavault-keyring, systemd-resolved, python3-packaging, unattended-upgrades, apt-listchanges, apticron, debconf (>= 0.5) | debconf-2.0
 Conflicts: cloud-init, gdm3, lightdm, lxdm, sddm, slim, wdm, xdm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault/openmediavault_8.9.0-1_all.deb
-Size: 8508940
-SHA256: 39a4ae0943f56683f29894b589e6607c815f287bb9bda8c343f855ff0f050a90
-SHA1: 02ae041560a3f187cc8205de5c4cb1d72c7229c1
-MD5sum: f9eb54eba9ec2ac16a7b14285a31cc59
+Filename: pool/main/o/openmediavault/openmediavault_8.9.1-1_all.deb
+Size: 8512136
+SHA256: 54b0d7991ddc932fe43c62494fe17018321131d04d97777461773ea3dbfa6e6d
+SHA1: 1ee0dc3b7f1f4ef849214405cb8bb646453f4e14
+MD5sum: da0f1faea15d28f2b798d8733feefecb
 Description: openmediavault - The open network attached storage solution
  openmediavault is a small and simple to use network attached storage system
  with a smart WebGUI.
@@ -336,19 +336,19 @@ Description: openmediavault Network UPS Tools (NUT) plugin
 Plugin-Section: admin
 
 Package: openmediavault-onedrive
-Version: 8.0.3-1
+Version: 8.0.5-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 247
-Depends: openmediavault (>= 8.8.2), onedrive (>= 2.5.2), sudo
+Installed-Size: 248
+Depends: openmediavault (>= 8.9.0), onedrive (>= 2.5.2), sudo
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-onedrive/openmediavault-onedrive_8.0.3-1_all.deb
-Size: 29822
-SHA256: 15840f685febc624d4f4d0bbef764c58295e80c383a7c4e11fcd3d04cfe13a0b
-SHA1: 02821e33003eb2129cf55c27cfa38dbbd456c561
-MD5sum: c282666a39a653270dc6690f2170579e
+Filename: pool/main/o/openmediavault-onedrive/openmediavault-onedrive_8.0.5-1_all.deb
+Size: 30370
+SHA256: 053119feeb76a832591db0e66f0097f16354c277db52c703dee0f9d6ef8b9120
+SHA1: 50de9130eb4f95f7e4c008ecf79412da9722584d
+MD5sum: 22d29caa25e34d21a6ee09b60f61aa36
 Description: openmediavault OneDrive plugin
  OneDrive is the cloud storage system of Microsoft. This plugin
  is synchronizing a shared folder with OneDrive cloud storage.
