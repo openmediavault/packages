@@ -5,21 +5,21 @@ Origin: openmediavault.org archive
 Label: openmediavault.org archive
 Suite: synchrony
 Codename: synchrony
-Date: Fri, 18 Dec 2026 08:40:41 UTC
+Date: Sun, 20 Dec 2026 10:04:43 UTC
 Architectures: amd64 arm64
 Components: main partner
 Description: openmediavault 8 (Synchrony)
 MD5Sum:
- d8b9958df56bc7505b13e7c95ef5acab 29599 main/binary-amd64/Packages
- 91b0ccd688ac1a4eb0e021f2472c8b13 9461 main/binary-amd64/Packages.gz
+ 9654cc7d5959e1b0f7b7da6c507c6c54 29599 main/binary-amd64/Packages
+ 67b8d946e61a5b1f60f2065ff34deb81 9458 main/binary-amd64/Packages.gz
  808b48e8a9b7984a958b44cde62d53df 166 main/binary-amd64/Release
- f4a51667d03dc30ae22911efd9560f80 648 main/debian-installer/binary-amd64/Packages
- 3f7370d279acd7dc64a0297d421ea75d 407 main/debian-installer/binary-amd64/Packages.gz
- 5f7c1edb2e24ad8da1a1dd1a81aa1626 29599 main/binary-arm64/Packages
- 3317874734a0d6308dbab075f8a4ee92 9458 main/binary-arm64/Packages.gz
+ be11169a540ec60d73c70d65957d479c 648 main/debian-installer/binary-amd64/Packages
+ 3bc582a25c273a2e2dab23abc28760d0 407 main/debian-installer/binary-amd64/Packages.gz
+ f78045cf7cd8f0ef2cbf8207b8923383 29599 main/binary-arm64/Packages
+ 3b026484c9a8d9ed3c8426db980c8fc9 9456 main/binary-arm64/Packages.gz
  8444ab5529de45bb52098828da7b7c16 166 main/binary-arm64/Release
- f4a51667d03dc30ae22911efd9560f80 648 main/debian-installer/binary-arm64/Packages
- 3f7370d279acd7dc64a0297d421ea75d 407 main/debian-installer/binary-arm64/Packages.gz
+ be11169a540ec60d73c70d65957d479c 648 main/debian-installer/binary-arm64/Packages
+ 3bc582a25c273a2e2dab23abc28760d0 407 main/debian-installer/binary-arm64/Packages.gz
  320564548167f13be69ec567098637fe 4957 main/source/Sources
  9ee8c75d84750bcafc3d2c11e19624d2 2007 main/source/Sources.gz
  2dbcbb4a81d683d75259c1f545df5958 167 main/source/Release
@@ -33,16 +33,16 @@ MD5Sum:
  7029066c27ac6f5ef18d660d5741979a 20 partner/source/Sources.gz
  14f10aa4e2d56c7b9ca558b987831ea8 170 partner/source/Release
 SHA1:
- 6e3a72b42bc04b69bdf2d0144cf700574be41802 29599 main/binary-amd64/Packages
- 3cb4cd63f357f4ec7a1104dfa9635d9fff0ac7a6 9461 main/binary-amd64/Packages.gz
+ 54a693a85c3d4d4bf6049ea9b830f2ca14e13041 29599 main/binary-amd64/Packages
+ 610a1341cfe0cf7410d74483ed8b2765ecc5c8ea 9458 main/binary-amd64/Packages.gz
  94c52f7dc728c471c6a657790d6e79f6f3b2272b 166 main/binary-amd64/Release
- 52194a993fae5221c63ebd29ae1e8c228136b50f 648 main/debian-installer/binary-amd64/Packages
- f2c622e66fcc6b570def14c1b9761ca9a57b8c23 407 main/debian-installer/binary-amd64/Packages.gz
- 385567599d39161cd8e2704edd0bff4552ee9f04 29599 main/binary-arm64/Packages
- bf26b35d83b16720738364506dba846032b9b255 9458 main/binary-arm64/Packages.gz
+ 04472d937d1a5acd80549df9dd306d633bce65ce 648 main/debian-installer/binary-amd64/Packages
+ ffa220bd5715797369aa0ed053c3edaf1e1d8626 407 main/debian-installer/binary-amd64/Packages.gz
+ 5e2668e5f9544fefd0f6cbd4657db3d49f1c227a 29599 main/binary-arm64/Packages
+ fe709ead21acd321762bacd4a203fffd6b5410b8 9456 main/binary-arm64/Packages.gz
  e633755551b39cf41d1682e644f8c0e65e050775 166 main/binary-arm64/Release
- 52194a993fae5221c63ebd29ae1e8c228136b50f 648 main/debian-installer/binary-arm64/Packages
- f2c622e66fcc6b570def14c1b9761ca9a57b8c23 407 main/debian-installer/binary-arm64/Packages.gz
+ 04472d937d1a5acd80549df9dd306d633bce65ce 648 main/debian-installer/binary-arm64/Packages
+ ffa220bd5715797369aa0ed053c3edaf1e1d8626 407 main/debian-installer/binary-arm64/Packages.gz
  33c7de3854dc956cf054a5b1bb83c8b4359407d7 4957 main/source/Sources
  399d5c60532d8a2bf0a2122553bf49d1d72383fc 2007 main/source/Sources.gz
  c8c2c90610bebee8186e692d3a2c9c6fee154108 167 main/source/Release
@@ -56,16 +56,16 @@ SHA1:
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 partner/source/Sources.gz
  808c98da26a17e45414f0ac17180bafc1a90ba86 170 partner/source/Release
 SHA256:
- c8f78801dd5ed8e165d7107a227ced01b159680c7a7112c39f82776748532fa7 29599 main/binary-amd64/Packages
- 24e44a7c1e7dc6c4b25436f5c2a680c36b025be6b899459221bfa9d9c1d3f3ac 9461 main/binary-amd64/Packages.gz
+ f9b9214f593336b8168fda0268befb999babaccde78788d839d2fed027e26bfe 29599 main/binary-amd64/Packages
+ 893d170203770b664bc1e72ecc20387c5e0cb6387d50345dd9588e1fd3f83b6a 9458 main/binary-amd64/Packages.gz
  12afb2bb70f30686d38c6e6e8a0eba679c328ae36e3accadd1d457c993bd209b 166 main/binary-amd64/Release
- 74355d7fd8e2b791eec36a7081dfc8895c50a49d364da612b8aa1206342dc706 648 main/debian-installer/binary-amd64/Packages
- da5d864f49ca5f4670576b42b673848ca44036cecb2e115dabb5ec2652e7476e 407 main/debian-installer/binary-amd64/Packages.gz
- b0b4e23d04bd5413506ac2d76b501caf69bbc3e23e82c86a4b86edf168cfa536 29599 main/binary-arm64/Packages
- 6de16f502a440a3a377b5dc4fc8692f621940fd75d65a54c299bf464e168a842 9458 main/binary-arm64/Packages.gz
+ 8678f471cde9e6a93673f285b8094d9dfb1991231f332d323aded8c32f063535 648 main/debian-installer/binary-amd64/Packages
+ 2cd57cdaf6943a56c0a3a83277ebe46c440795bb2e135447c8b29b4838a4fbaf 407 main/debian-installer/binary-amd64/Packages.gz
+ 2c3d33a5a8795d50ce247117642b6b14ca1ab13dfeb83df1723702ef0acf7767 29599 main/binary-arm64/Packages
+ 671c11dd26c327c12d6e2f819e216e7649a6de741bd35c3837276cce5ef5e200 9456 main/binary-arm64/Packages.gz
  624e4bcfd135aef9a08e7d2709e75871fdfb296681c85129169eb5a635ffa7cd 166 main/binary-arm64/Release
- 74355d7fd8e2b791eec36a7081dfc8895c50a49d364da612b8aa1206342dc706 648 main/debian-installer/binary-arm64/Packages
- da5d864f49ca5f4670576b42b673848ca44036cecb2e115dabb5ec2652e7476e 407 main/debian-installer/binary-arm64/Packages.gz
+ 8678f471cde9e6a93673f285b8094d9dfb1991231f332d323aded8c32f063535 648 main/debian-installer/binary-arm64/Packages
+ 2cd57cdaf6943a56c0a3a83277ebe46c440795bb2e135447c8b29b4838a4fbaf 407 main/debian-installer/binary-arm64/Packages.gz
  0853df85158a021abe93e648f594632eac7a7d49088e2824843095e268ca3c38 4957 main/source/Sources
  e6874d2789c3c101347b95c97d4990a835039426ff29b9d82d795aad8b571743 2007 main/source/Sources.gz
  9976d21826c95c9baf295e979bb6bd44afb7fa0b518c6644fb8b7ff1400b9d89 167 main/source/Release
@@ -80,19 +80,19 @@ SHA256:
  7c3dacd4f465f84975450aa895107bc310eca8b0b5ebcd6b3e488eb9adecf5b0 170 partner/source/Release
 -----BEGIN PGP SIGNATURE-----
 
-iF0EARECAB0WIQQPa8wXwmv63CfyIQB+emxZLvNdEwUCayTxiQAKCRB+emxZLvNd
-E+dsAJ43p/JrrFjCLbbXy0o2/ZIUlPRnugCZAaYodlQaB8YAun/1zAsFhclFkiGJ
-AjMEAQEKAB0WIQTWdQbIeOCKlP1+AJQkhj8McWuYCwUCayTxiQAKCRAkhj8McWuY
-C0ayD/9BtNDe7jx3jufBW1UOqRD2z0MUE8FqWpll2qaaZBfXWUKHOxoJNjpevryP
-mD2Jqf17mB+Bgif3Yc926w2lTJ3KXJG5wbsB4LJyUH32c2RdbFQzHZ1PpWZGwLN0
-iGwbWNd4txEJGqDB3hEJUzsVYVxuqILyM20ZR2kbugY/fgrbmPem6EWQkF5d6kG1
-dHCfjh2GV2k6AgqyDSXk0HbNHFezESVVybSBHlLOOjHmyXLPGVlbzAgMrVSsbDJO
-2drkAUvy6LZWY+fry0T9lmT7gKQXfIgWbW27rgf3C6nm5605+fPRTwumuR4CYBql
-TmUZ0xv9obZGYbsAMs4n5Ylo1NtmPqEOQ0ubzzRQwAiI6eXpGumVH/O+soqynXgX
-azR/y3NRLO1h82QgSBedcqEPwE7R9tHbEbkE6OQCrmtlRGo5d7tjj/IYD1fqpBM8
-VLur6hH7J5g0fJxEwFCZYRxQW71k9tcAj9o3UTMHDV3ZV4EJ28ixd11Wur5+KdSz
-sBUGfnITu1dqcZLjiwH7wN/g8Xbn082aUf8ToI1j1Gv4K0+bqoW84ATqM4ndDNKO
-iy66vGZDSTzTDtSaRIjtk4yzgb4HScx1jb786OpxpmSESAKICsshw4O1HZpD+e9O
-6EUprDXh826plZribiqfnBuuxVSq8j/yNQgYqzUVGGeGz9Mf6w==
-=I7X1
+iF0EARECAB0WIQQPa8wXwmv63CfyIQB+emxZLvNdEwUCayeoOwAKCRB+emxZLvNd
+E9S7AJ4nIq9L4yexRLP8AgQDN1pE6J7j0gCbBtxRcDBrgFn414rEuSxmHOn7+XaJ
+AjMEAQEKAB0WIQTWdQbIeOCKlP1+AJQkhj8McWuYCwUCayeoOwAKCRAkhj8McWuY
+C04rD/wKBpUzup+2E31n8AgxSD3ApltmG8UJziNTbsp0I0SDTj8eF32BYkrec5bm
+evurRGoEiJ7uet0wz4TJSOUHYMvBuDYkQXre+2wH5aMW689lgAFzSr/LVgl/ngEl
+o0tOY5owaVJ8TmZ2i3yIUSTxmmz04axTqvwA4448n/wULztDEF97lcwWVVjSRSD5
+jmgMJn1QnbAMhkzGRtbZ4u6YrJgMgOtZaX1EmN1WWQalsq6QlCOo52Xa07JgEKTp
+HeKEyDPfFYPcEtJcPrUOZMnklv4FBhcMNmMXx8aUqYhdIeIJzJ7VtZt1s3zBnRES
+6HPNiBodG8DEEcp2hGCEjtgVB+MDrjp1LWCdGx++iCdOVrpDck82YzoXEzyNC3yW
+PKhMUNSatrW4tHvICTfVZWIIGqRY8Sk0vemYtIq4VnlQ3f9NpG0mu8rNYJFYVMb8
+7uyyiH7f+LrT3tqRoxaZ23j5mZ/RDUUMoRpXIUnW8JQdYNzjns6T+IDnYmOdDXVH
+MBgbHKB8altb1pyMDmW45fKE6bXLxOWuK2aLF0mQKUZIxKVZJnCbDPXM0ME3ADGG
+0VSJwop1XCxReRJhaR+glc6Ql1/WlJ0EwKNyGHAZuJykMOnmDKhvposVxSs4wWD6
+4FBqEBRHYqbCjkzNVVslD7lYCvIXdY6proEu0EZNRhXzcLV8CQ==
+=ySuG
 -----END PGP SIGNATURE-----
