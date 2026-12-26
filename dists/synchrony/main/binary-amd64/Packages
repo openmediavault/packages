@@ -18,20 +18,20 @@ Description: folder synchronization with OneDrive
  storage.
 
 Package: openmediavault
-Version: 8.9.5-1
+Version: 8.9.6-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 19695
-Depends: php-fpm, libpam-modules, php-json, dpkg, patch, dash, mawk | gawk, php-cgi, php-cli, php-mbstring, php-pam, sudo, ethtool, python3-dialog, python3-samba, acl, iproute2, xfsprogs, jfsutils, ntfs-3g, wsdd-server, sdparm, mdadm, postfix, libsasl2-modules, bsd-mailx, python3-dbus, linux-cpupower, rsyslog, logrotate, smartmontools, openssl, openssh-server, uuid, tzdata, nfs-kernel-server, lsb-release, sshpass, grep, zstd, wget, util-linux, samba, samba-common-bin, rsync, apt-utils, netplan.io, avahi-daemon, libnss-mdns, iptables, monit, beep, php-bcmath, sed, gdisk, rrdtool, collectd, cron, anacron, quota, php-xml, login, quotatool, whiptail, lvm2, ca-certificates, libc-bin, findutils, coreutils, xmlstarlet, mount, parted, bash, diffutils, lsof, gnupg, rrdcached, locales, nginx, bash-completion, python3, f2fs-tools, python3-apt, wpasupplicant, systemd, systemd-sysv, btrfs-progs, jc, samba-vfs-modules, pciutils, python3-pyudev, python3-natsort, jq, chrony, python3-netifaces, udev, python3-lxml, openmediavault-salt (>= 8.1.0), libnss-myhostname, php-yaml, python3-click, python3-cached-property, python3-polib, libnss-systemd, libnss-resolve, debian-archive-keyring, openmediavault-keyring, systemd-resolved, python3-packaging, unattended-upgrades, apt-listchanges, apticron, debconf (>= 0.5) | debconf-2.0
+Installed-Size: 19696
+Depends: php-fpm, libpam-modules, php-json, dpkg, patch, dash, mawk | gawk, php-cgi, php-cli, php-mbstring, php-pam, sudo, ethtool, python3-dialog, python3-samba, acl, iproute2, xfsprogs, jfsutils, ntfs-3g, wsdd-server, sdparm, mdadm, postfix, libsasl2-modules, bsd-mailx, python3-dbus, linux-cpupower, rsyslog, logrotate, smartmontools, openssl, openssh-server, uuid, tzdata, nfs-kernel-server, lsb-release, sshpass, grep, zstd, wget, util-linux, samba, samba-common-bin, rsync, apt-utils, netplan.io, avahi-daemon, libnss-mdns, iptables, monit, beep, php-bcmath, sed, gdisk, rrdtool, collectd, cron, anacron, quota, php-xml, login, quotatool, whiptail, lvm2, ca-certificates, libc-bin, findutils, coreutils, xmlstarlet, mount, parted, bash, diffutils, lsof, gnupg, rrdcached, locales, nginx, bash-completion, python3, f2fs-tools, python3-apt, wpasupplicant, systemd, systemd-sysv, btrfs-progs, jc, samba-vfs-modules, pciutils, python3-pyudev, python3-natsort, jq, chrony, python3-netifaces, udev, python3-lxml, openmediavault-salt (>= 8.1.0), libnss-myhostname, php-yaml, python3-click, python3-cached-property, python3-polib, libnss-systemd, libnss-resolve, debian-archive-keyring, openmediavault-keyring, systemd-resolved, python3-packaging, unattended-upgrades, apt-listchanges, apticron, python3-btrfsutil, debconf (>= 0.5) | debconf-2.0
 Conflicts: cloud-init, gdm3, lightdm, lxdm, sddm, slim, wdm, xdm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault/openmediavault_8.9.5-1_all.deb
-Size: 8519868
-SHA256: f059603137f2de6af7bc5a3a9eeb55e2162bc812dafacbf52a181f9e5065d8ed
-SHA1: 9525097411e031771bb7d6aa68ed7c8b8a3bc7ac
-MD5sum: 48edd7eff563d74069b7cbde821c803e
+Filename: pool/main/o/openmediavault/openmediavault_8.9.6-1_all.deb
+Size: 8520068
+SHA256: f64c85df6297740233b34c4eca831f4f07dbda95d649008e8ab898685ee017c2
+SHA1: 4615b7637ffe491bf96323fa680ffcd8a2b5665f
+MD5sum: cbf1ed84a0b5be0a4708df2aa1445ee5
 Description: openmediavault - The open network attached storage solution
  openmediavault is a small and simple to use network attached storage system
  with a smart WebGUI.
@@ -295,6 +295,27 @@ Description: openmediavault Logical Volume Manager (LVM2) plugin
  groups can be allocated to logical volumes, which are accessed as regular
  block devices.
 Plugin-Section: filesystems
+
+Package: openmediavault-mcp
+Version: 8.0.0-1
+Architecture: amd64
+Maintainer: Volker Theile <volker.theile@openmediavault.org>
+Installed-Size: 9151
+Depends: openmediavault (>= 8.9.5)
+Homepage: https://www.openmediavault.org
+Priority: optional
+Section: net
+Filename: pool/main/o/openmediavault-mcp/openmediavault-mcp_8.0.0-1_amd64.deb
+Size: 3112224
+SHA256: b031584b578e72be9c5227a5db8c106c30033a3f3a71e165027ccacae91a02b1
+SHA1: 0a964632e10065219b48780fb41f98b6f2ddc769
+MD5sum: c9264fc6898e2ac7d4edb56acc3d7c4a
+Description: openmediavault MCP server plugin
+ Exposes the Model Context Protocol (MCP) over HTTP so that administrators
+ can manage the system with MCP clients such as Claude Code or VS Code.
+ Access is granted by bearer tokens that are managed in the web interface.
+Plugin-Architecture: amd64, arm64, armhf
+Plugin-Section: services
 
 Package: openmediavault-md
 Version: 8.1.10-1
