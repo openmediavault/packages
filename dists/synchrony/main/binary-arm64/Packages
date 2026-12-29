@@ -18,20 +18,20 @@ Description: folder synchronization with OneDrive
  storage.
 
 Package: openmediavault
-Version: 8.9.6-1
+Version: 8.10.0-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 19696
+Installed-Size: 19759
 Depends: php-fpm, libpam-modules, php-json, dpkg, patch, dash, mawk | gawk, php-cgi, php-cli, php-mbstring, php-pam, sudo, ethtool, python3-dialog, python3-samba, acl, iproute2, xfsprogs, jfsutils, ntfs-3g, wsdd-server, sdparm, mdadm, postfix, libsasl2-modules, bsd-mailx, python3-dbus, linux-cpupower, rsyslog, logrotate, smartmontools, openssl, openssh-server, uuid, tzdata, nfs-kernel-server, lsb-release, sshpass, grep, zstd, wget, util-linux, samba, samba-common-bin, rsync, apt-utils, netplan.io, avahi-daemon, libnss-mdns, iptables, monit, beep, php-bcmath, sed, gdisk, rrdtool, collectd, cron, anacron, quota, php-xml, login, quotatool, whiptail, lvm2, ca-certificates, libc-bin, findutils, coreutils, xmlstarlet, mount, parted, bash, diffutils, lsof, gnupg, rrdcached, locales, nginx, bash-completion, python3, f2fs-tools, python3-apt, wpasupplicant, systemd, systemd-sysv, btrfs-progs, jc, samba-vfs-modules, pciutils, python3-pyudev, python3-natsort, jq, chrony, python3-netifaces, udev, python3-lxml, openmediavault-salt (>= 8.1.0), libnss-myhostname, php-yaml, python3-click, python3-cached-property, python3-polib, libnss-systemd, libnss-resolve, debian-archive-keyring, openmediavault-keyring, systemd-resolved, python3-packaging, unattended-upgrades, apt-listchanges, apticron, python3-btrfsutil, debconf (>= 0.5) | debconf-2.0
 Conflicts: cloud-init, gdm3, lightdm, lxdm, sddm, slim, wdm, xdm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault/openmediavault_8.9.6-1_all.deb
-Size: 8520068
-SHA256: f64c85df6297740233b34c4eca831f4f07dbda95d649008e8ab898685ee017c2
-SHA1: 4615b7637ffe491bf96323fa680ffcd8a2b5665f
-MD5sum: cbf1ed84a0b5be0a4708df2aa1445ee5
+Filename: pool/main/o/openmediavault/openmediavault_8.10.0-1_all.deb
+Size: 8534554
+SHA256: 93fd6b3a7cd948f59b4421d644a79ac2eb72ef62c055629857ef58ef2974af3e
+SHA1: d01421bcd15a73c265fc07db118a3f333c165cdd
+MD5sum: 2666cc335576665a5468671603ccd607
 Description: openmediavault - The open network attached storage solution
  openmediavault is a small and simple to use network attached storage system
  with a smart WebGUI.
@@ -114,19 +114,19 @@ Description: openmediavault Bcache plugin
 Plugin-Section: filesystems
 
 Package: openmediavault-clamav
-Version: 8.0.5-1
+Version: 8.1.0-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 409
-Depends: openmediavault (>= 8.8.1), clamav-daemon (>= 0.102), clamav-freshclam, clamdscan
+Installed-Size: 418
+Depends: openmediavault (>= 8.10.0), clamav-daemon (>= 0.102), clamav-freshclam, clamdscan
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: utils
-Filename: pool/main/o/openmediavault-clamav/openmediavault-clamav_8.0.5-1_all.deb
-Size: 55658
-SHA256: f7517b86f90d79d32a18822465c124ddb0415c06d3b2ec49b887669acfb82c2a
-SHA1: 808aac277143db58b9edb7fbd0a0433c02d05e54
-MD5sum: 5d36ee1897e8ba9daf94530ba8b8771e
+Filename: pool/main/o/openmediavault-clamav/openmediavault-clamav_8.1.0-1_all.deb
+Size: 56936
+SHA256: 8384d85a17fe32a010561fb1370826eb0765986ac27fa5e692b76a253f42c0c6
+SHA1: 319e3b4608317b5803fd4b06ce41105e8ac5a22e
+MD5sum: 0f7d19d2f7335a3dade0a82e5c4b2582
 Description: openmediavault ClamAV plugin
  Clam AntiVirus is an anti-virus toolkit for Unix.
 Plugin-Section: utilities
@@ -231,19 +231,19 @@ Description: openmediavault hosts plugin
 Plugin-Section: network
 
 Package: openmediavault-k8s
-Version: 8.2.9-1
+Version: 8.2.10-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 1325
-Depends: openmediavault (>= 8.7.0), bash, git, tar, xz-utils
+Installed-Size: 1332
+Depends: openmediavault (>= 8.10.0), bash, git, tar, xz-utils
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-k8s/openmediavault-k8s_8.2.9-1_all.deb
-Size: 160224
-SHA256: 8d666c2caa0d89ade4b844a02c01ad3acbcb2161b36a341b3f9aa97cc984d03e
-SHA1: 28880c26ad1d5c16c6f8d8976b856923b4ee6607
-MD5sum: d3e076b45213e658ed3f806cb03d628d
+Filename: pool/main/o/openmediavault-k8s/openmediavault-k8s_8.2.10-1_all.deb
+Size: 161730
+SHA256: 799c36740ac9c0cc8e81aa1af7a1406a735bc6bb6a8f6ccbfbcfaa03f5724bdc
+SHA1: 2651c10e78efbdfbb0821cc8911a9259d8293057
+MD5sum: a652a265504c9163495a83ee28d753f8
 Description: openmediavault Kubernetes plugin
  Kubernetes is an open-source platform for orchestrating and
  managing containerized/dockerized applications in an automated,
@@ -318,38 +318,38 @@ Plugin-Architecture: amd64, arm64, armhf
 Plugin-Section: services
 
 Package: openmediavault-md
-Version: 8.1.10-1
+Version: 8.1.11-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 285
-Depends: openmediavault (>= 8.8.1), mdadm
+Depends: openmediavault (>= 8.10.0), mdadm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-md/openmediavault-md_8.1.10-1_all.deb
+Filename: pool/main/o/openmediavault-md/openmediavault-md_8.1.11-1_all.deb
 Size: 33766
-SHA256: 274b1b6413b3799e8717435929c9a7f187f026ee5af843b5c58e80018767a45b
-SHA1: 41177a22f4795916935841e6dc448146efc16269
-MD5sum: b2e484813a25d403255b82a6f5d107d0
+SHA256: e730cdce52eee85eed85a4ae06f6dc8040fb86e30b2102790a901cdf17e3f912
+SHA1: 6898c3e7f9c32f67b5a7e0ca0d6e2b53959bd1c8
+MD5sum: c8c72fb5a3299fd0a5c5de629f8ac868
 Description: openmediavault Linux MD (Software RAID) plugin
  This plugin is used to create, manage, and monitor Linux MD (Multiple
  Device) devices.
 Plugin-Section: filesystems
 
 Package: openmediavault-nut
-Version: 8.0.10-1
+Version: 8.0.11-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 306
-Depends: openmediavault (>= 8.9.4), nut, udev
+Installed-Size: 307
+Depends: openmediavault (>= 8.10.0), nut, udev
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-nut/openmediavault-nut_8.0.10-1_all.deb
-Size: 41094
-SHA256: 1e420ee3c4dc896d98dc04c51b987b9dce95de4e2d755b5f385c0d54d66fe13f
-SHA1: be806b401a5a0897542fb06a5af93dc008dab575
-MD5sum: 9cde45b25a2a9c567ca9319c8556ca25
+Filename: pool/main/o/openmediavault-nut/openmediavault-nut_8.0.11-1_all.deb
+Size: 41318
+SHA256: a50827511ecf89003a9559bc2ba10164069374e91279fde58b3e1dca17add37f
+SHA1: e890f6ff405ff90e5238ee477ecc7e2852d5d323
+MD5sum: 64a8cba85006bf9ddb847ea55c252a96
 Description: openmediavault Network UPS Tools (NUT) plugin
  Network UPS Tools (NUT) is a client/server monitoring system that
  allows computers to share uninterruptible power supply (UPS) and
@@ -537,19 +537,19 @@ Description: openmediavault TFTP-Server plugin
 Plugin-Section: sharing
 
 Package: openmediavault-usbbackup
-Version: 8.0.3-2
+Version: 8.1.0-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 297
-Depends: smartmontools, rsync, openmediavault (>= 8.8.1)
+Installed-Size: 303
+Depends: smartmontools, rsync, openmediavault (>= 8.10.0)
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-usbbackup/openmediavault-usbbackup_8.0.3-2_all.deb
-Size: 44096
-SHA256: b4025bf195dc35136306109c4f5b9d42966d051ab1e9ac97245a699b90c16bf3
-SHA1: d9df1ac8dd6b53ffad915d4e05e62d654aede3bb
-MD5sum: 849d633659e1b40f6777217d75f487db
+Filename: pool/main/o/openmediavault-usbbackup/openmediavault-usbbackup_8.1.0-1_all.deb
+Size: 44990
+SHA256: ed30f6b543d2be32e11cbfc2f094ae012a84f1bb96016ba9d481f572b93b4556
+SHA1: 9e1413df6c9edfd939b3293c9698cdbf5c5fa006
+MD5sum: a09c38ed75ac2cdad28eccb70d43b6c5
 Description: openmediavault USB/eSATA/SAS/SD backup plugin
  Automatically synchronise a shared folder to an USB/eSATA/SAS/SD device
  and vice verse when it is plugged in.
