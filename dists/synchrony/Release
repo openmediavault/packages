@@ -2,18 +2,18 @@ Origin: openmediavault.org archive
 Label: openmediavault.org archive
 Suite: synchrony
 Codename: synchrony
-Date: Tue, 29 Dec 2026 14:41:30 UTC
+Date: Tue, 29 Dec 2026 15:00:15 UTC
 Architectures: amd64 arm64
 Components: main partner
 Description: openmediavault 8 (Synchrony)
 MD5Sum:
- aef94c7deb07f1c06c4f215ee3eae01e 30472 main/binary-amd64/Packages
- 5bec0e93d0f7f2c3a5008e543500446e 9722 main/binary-amd64/Packages.gz
+ 1071d11b14c0eafab952767ff49985e3 30472 main/binary-amd64/Packages
+ ecf3b3e5340ce1391844d8d946ca1af7 9734 main/binary-amd64/Packages.gz
  808b48e8a9b7984a958b44cde62d53df 166 main/binary-amd64/Release
  be11169a540ec60d73c70d65957d479c 648 main/debian-installer/binary-amd64/Packages
  3bc582a25c273a2e2dab23abc28760d0 407 main/debian-installer/binary-amd64/Packages.gz
- 67cfb567d47dc66528f36df88a5be08e 30472 main/binary-arm64/Packages
- aed553ca4c2f2527c1ba9d6113ba714d 9727 main/binary-arm64/Packages.gz
+ 3ff2bfa6f916a6781ebc5a806706b298 30472 main/binary-arm64/Packages
+ 29eaaf4523c7501c2ab7c367ee4e7828 9733 main/binary-arm64/Packages.gz
  8444ab5529de45bb52098828da7b7c16 166 main/binary-arm64/Release
  be11169a540ec60d73c70d65957d479c 648 main/debian-installer/binary-arm64/Packages
  3bc582a25c273a2e2dab23abc28760d0 407 main/debian-installer/binary-arm64/Packages.gz
@@ -30,13 +30,13 @@ MD5Sum:
  7029066c27ac6f5ef18d660d5741979a 20 partner/source/Sources.gz
  14f10aa4e2d56c7b9ca558b987831ea8 170 partner/source/Release
 SHA1:
- e0146291535d40fd780545988ea52452a8cf0fae 30472 main/binary-amd64/Packages
- 67f64fd3a59bbcfca728998193219e778885449b 9722 main/binary-amd64/Packages.gz
+ 4c7deef63c9ff28806dcace2ca99210d7693efa5 30472 main/binary-amd64/Packages
+ 10607da46664c7793720d8766e85aac8f80095cb 9734 main/binary-amd64/Packages.gz
  94c52f7dc728c471c6a657790d6e79f6f3b2272b 166 main/binary-amd64/Release
  04472d937d1a5acd80549df9dd306d633bce65ce 648 main/debian-installer/binary-amd64/Packages
  ffa220bd5715797369aa0ed053c3edaf1e1d8626 407 main/debian-installer/binary-amd64/Packages.gz
- cf89da7b3cc5e72a47aaa3e59083fb1a72727c93 30472 main/binary-arm64/Packages
- da511567c725cb5811f29649449f925cd3f83322 9727 main/binary-arm64/Packages.gz
+ d2f85c3b4500be42fa7eb209394ae7fcdc93b727 30472 main/binary-arm64/Packages
+ dd095e2f4520c08f86101975279ac9feaac7524d 9733 main/binary-arm64/Packages.gz
  e633755551b39cf41d1682e644f8c0e65e050775 166 main/binary-arm64/Release
  04472d937d1a5acd80549df9dd306d633bce65ce 648 main/debian-installer/binary-arm64/Packages
  ffa220bd5715797369aa0ed053c3edaf1e1d8626 407 main/debian-installer/binary-arm64/Packages.gz
@@ -53,13 +53,13 @@ SHA1:
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 partner/source/Sources.gz
  808c98da26a17e45414f0ac17180bafc1a90ba86 170 partner/source/Release
 SHA256:
- 89e89e957e423866aada19c1d229cc56ef0d4b471211176f284d20b4ccbb9123 30472 main/binary-amd64/Packages
- 2706c567836b0c5a95298630ef6b4e6d338e737f95db5763f3f43fae36c35e2d 9722 main/binary-amd64/Packages.gz
+ 6ded33a89fb63a529f635d3a0bee7823bd8b41f64bd95fb131b45c6942758eeb 30472 main/binary-amd64/Packages
+ 90bc1e28e9152d67ab5a751218318bf78f00bc1a83773c14ebc95257a6367f5d 9734 main/binary-amd64/Packages.gz
  12afb2bb70f30686d38c6e6e8a0eba679c328ae36e3accadd1d457c993bd209b 166 main/binary-amd64/Release
  8678f471cde9e6a93673f285b8094d9dfb1991231f332d323aded8c32f063535 648 main/debian-installer/binary-amd64/Packages
  2cd57cdaf6943a56c0a3a83277ebe46c440795bb2e135447c8b29b4838a4fbaf 407 main/debian-installer/binary-amd64/Packages.gz
- d97a879cec6396540e192624360ce329666857da1743e46d8c2ccdf7337f1816 30472 main/binary-arm64/Packages
- ed79a5d8e7412d00e254a4f5ad5f302121caec32406dd2bf4fb2fb25db7d0852 9727 main/binary-arm64/Packages.gz
+ 339f66a829764bd9aa971fed74fe3a88f411f0ba8a31a87d5b24738e93f35682 30472 main/binary-arm64/Packages
+ 6b9bb860d98f6996da48db61897e4885acbc42a14b80102b2ced7d25c31d8e11 9733 main/binary-arm64/Packages.gz
  624e4bcfd135aef9a08e7d2709e75871fdfb296681c85129169eb5a635ffa7cd 166 main/binary-arm64/Release
  8678f471cde9e6a93673f285b8094d9dfb1991231f332d323aded8c32f063535 648 main/debian-installer/binary-arm64/Packages
  2cd57cdaf6943a56c0a3a83277ebe46c440795bb2e135447c8b29b4838a4fbaf 407 main/debian-installer/binary-arm64/Packages.gz
