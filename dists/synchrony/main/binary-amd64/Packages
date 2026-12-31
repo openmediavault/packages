@@ -337,7 +337,7 @@ Description: openmediavault Linux MD (Software RAID) plugin
 Plugin-Section: filesystems
 
 Package: openmediavault-nut
-Version: 8.0.12-1
+Version: 8.0.12-2
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 311
@@ -345,11 +345,11 @@ Depends: openmediavault (>= 8.10.0), nut, udev
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-nut/openmediavault-nut_8.0.12-1_all.deb
+Filename: pool/main/o/openmediavault-nut/openmediavault-nut_8.0.12-2_all.deb
 Size: 40994
-SHA256: 0f133b54ffd3a88b6e7774da5e3a0a08abcbb2fc51d6cda7f41bdf13930f51ea
-SHA1: 3b1fef9141587405cc8ecd3a12e59d37a6387272
-MD5sum: 7fb9e4dbf37550c267fdc5f81728c1cf
+SHA256: ab25c01de5424016aa59829a9d84cb87fe935bf4772ec8a5acd5928b5832de4c
+SHA1: f631e6005b94f4e7e56c33c7bd0f6cddb6445416
+MD5sum: 65ca7a332b999984b48aacd450844c60
 Description: openmediavault Network UPS Tools (NUT) plugin
  Network UPS Tools (NUT) is a client/server monitoring system that
  allows computers to share uninterruptible power supply (UPS) and
@@ -537,7 +537,7 @@ Description: openmediavault TFTP-Server plugin
 Plugin-Section: sharing
 
 Package: openmediavault-usbbackup
-Version: 8.1.1-1
+Version: 8.1.1-2
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 310
@@ -545,11 +545,11 @@ Depends: smartmontools, rsync, openmediavault (>= 8.10.0)
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-usbbackup/openmediavault-usbbackup_8.1.1-1_all.deb
-Size: 45670
-SHA256: 61a66ca986f69e42bdaad53779d1c814ec54357aac0f2ff1fd503160d07e4d46
-SHA1: 6877235fe4c7f208e11bfca0d329ad5f62c22c3d
-MD5sum: 9c9605c612bec58b936fd5c4f7e0398b
+Filename: pool/main/o/openmediavault-usbbackup/openmediavault-usbbackup_8.1.1-2_all.deb
+Size: 45674
+SHA256: 6b86404ab694c04afc98cfcbe4e7542ca7b6012ea534429006047bb3dfee3142
+SHA1: 8e262f1185f75f3c9cb45c593056cd131ae8af51
+MD5sum: 44f2c042397e85a8464406c085af0060
 Description: openmediavault USB/eSATA/SAS/SD backup plugin
  Automatically synchronise a shared folder to an USB/eSATA/SAS/SD device
  and vice verse when it is plugged in.
