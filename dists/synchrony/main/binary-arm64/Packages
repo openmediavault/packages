@@ -18,20 +18,20 @@ Description: folder synchronization with OneDrive
  storage.
 
 Package: openmediavault
-Version: 8.11.0-2
+Version: 8.11.0-3
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 19751
+Installed-Size: 19752
 Depends: php-fpm, libpam-modules, php-json, dpkg, patch, dash, mawk | gawk, php-cgi, php-cli, php-mbstring, php-pam, sudo, ethtool, python3-dialog, python3-samba, acl, iproute2, xfsprogs, jfsutils, ntfs-3g, wsdd-server, sdparm, mdadm, postfix, libsasl2-modules, bsd-mailx, python3-dbus, linux-cpupower, rsyslog, logrotate, smartmontools, openssl, openssh-server, uuid, tzdata, nfs-kernel-server, lsb-release, sshpass, grep, zstd, wget, util-linux, samba, samba-common-bin, rsync, apt-utils, netplan.io, avahi-daemon, libnss-mdns, iptables, monit, beep, php-bcmath, sed, gdisk, rrdtool, collectd, cron, anacron, quota, php-xml, login, quotatool, whiptail, lvm2, ca-certificates, libc-bin, findutils, coreutils, xmlstarlet, mount, parted, bash, diffutils, lsof, gnupg, rrdcached, locales, nginx, bash-completion, python3, f2fs-tools, python3-apt, wpasupplicant, systemd, systemd-sysv, btrfs-progs, jc, samba-vfs-modules, pciutils, python3-pyudev, python3-natsort, jq, chrony, python3-netifaces, udev, python3-lxml, openmediavault-salt (>= 8.1.0), libnss-myhostname, php-yaml, python3-click, python3-cached-property, python3-polib, libnss-systemd, libnss-resolve, debian-archive-keyring, openmediavault-keyring, systemd-resolved, python3-packaging, unattended-upgrades, apt-listchanges, apticron, python3-btrfsutil, debconf (>= 0.5) | debconf-2.0
 Conflicts: cloud-init, gdm3, lightdm, lxdm, sddm, slim, wdm, xdm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault/openmediavault_8.11.0-2_all.deb
-Size: 8513996
-SHA256: 4fd753976d110c8bbd5b2c8c3073bedcfc3f825998f6390c2554f1d3b4dcbdc5
-SHA1: a016e89837f96d0066260614afd5e887ac43c121
-MD5sum: f1b580d338511b8243da8f0aa111e66b
+Filename: pool/main/o/openmediavault/openmediavault_8.11.0-3_all.deb
+Size: 8514206
+SHA256: 5ed6d61f5754fb9562b2a8c1063443849ba7027d84f7563d7a6fc054df83eca7
+SHA1: f436c6598636cd76eddc3ebad2ca66e5f41a04b6
+MD5sum: fe035f7b1de4c6b3bb6b177af2996a7a
 Description: openmediavault - The open network attached storage solution
  openmediavault is a small and simple to use network attached storage system
  with a smart WebGUI.
@@ -231,7 +231,7 @@ Description: openmediavault hosts plugin
 Plugin-Section: network
 
 Package: openmediavault-k8s
-Version: 8.2.12-1
+Version: 8.2.12-2
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 1343
@@ -239,11 +239,11 @@ Depends: openmediavault (>= 8.11.0), bash, git, tar, xz-utils
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-k8s/openmediavault-k8s_8.2.12-1_all.deb
-Size: 162694
-SHA256: 092c589de2001c825a3bfc1c1e67397b605693455b8e176bd7e6b30f1bb219c8
-SHA1: cc26e3a6a92d719b37ffd07c10a32245b0d452c3
-MD5sum: 5e7fcec19ada6d4c4a3697b9e00206b2
+Filename: pool/main/o/openmediavault-k8s/openmediavault-k8s_8.2.12-2_all.deb
+Size: 162676
+SHA256: 7172415bb7c1f55541b7193396640ec927f9cab5cc0046b71d7a952683b5add4
+SHA1: 4874eed13e4ff9f6e662440970cca75aeaa92d1f
+MD5sum: f102302edd0c18e3e28e246489546a2d
 Description: openmediavault Kubernetes plugin
  Kubernetes is an open-source platform for orchestrating and
  managing containerized/dockerized applications in an automated,
