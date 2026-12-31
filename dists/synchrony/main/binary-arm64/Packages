@@ -18,7 +18,7 @@ Description: folder synchronization with OneDrive
  storage.
 
 Package: openmediavault
-Version: 8.11.0-1
+Version: 8.11.0-2
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
 Installed-Size: 19751
@@ -27,11 +27,11 @@ Conflicts: cloud-init, gdm3, lightdm, lxdm, sddm, slim, wdm, xdm
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault/openmediavault_8.11.0-1_all.deb
-Size: 8513502
-SHA256: 3fc36a7ad33f2302288f446b246852969bf92d0e3f18ac910b4125e6d30b2566
-SHA1: 37c63ed24ef87bfaf221316813b8420ae45b6cea
-MD5sum: fe4bb53de3d136bd2acde0da8b7ec40c
+Filename: pool/main/o/openmediavault/openmediavault_8.11.0-2_all.deb
+Size: 8513996
+SHA256: 4fd753976d110c8bbd5b2c8c3073bedcfc3f825998f6390c2554f1d3b4dcbdc5
+SHA1: a016e89837f96d0066260614afd5e887ac43c121
+MD5sum: f1b580d338511b8243da8f0aa111e66b
 Description: openmediavault - The open network attached storage solution
  openmediavault is a small and simple to use network attached storage system
  with a smart WebGUI.
@@ -231,19 +231,19 @@ Description: openmediavault hosts plugin
 Plugin-Section: network
 
 Package: openmediavault-k8s
-Version: 8.2.11-1
+Version: 8.2.12-1
 Architecture: all
 Maintainer: Volker Theile <volker.theile@openmediavault.org>
-Installed-Size: 1342
+Installed-Size: 1343
 Depends: openmediavault (>= 8.11.0), bash, git, tar, xz-utils
 Homepage: https://www.openmediavault.org
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-k8s/openmediavault-k8s_8.2.11-1_all.deb
-Size: 162456
-SHA256: ea689ae7ef5380461db8ad18bda890e55e169e0e5b1fcb6088bcf3ed198c76c1
-SHA1: ab9917b312ce6ccc6a622e12709e48227aeb8dca
-MD5sum: 72b7f1b8ef0e28e47bdab5dbacdd4294
+Filename: pool/main/o/openmediavault-k8s/openmediavault-k8s_8.2.12-1_all.deb
+Size: 162694
+SHA256: 092c589de2001c825a3bfc1c1e67397b605693455b8e176bd7e6b30f1bb219c8
+SHA1: cc26e3a6a92d719b37ffd07c10a32245b0d452c3
+MD5sum: 5e7fcec19ada6d4c4a3697b9e00206b2
 Description: openmediavault Kubernetes plugin
  Kubernetes is an open-source platform for orchestrating and
  managing containerized/dockerized applications in an automated,
